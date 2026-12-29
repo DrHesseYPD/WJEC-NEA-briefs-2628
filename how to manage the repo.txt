@@ -1,0 +1,20 @@
+This folder is a local repo linked to a github repository for a github page
+https://github.com/DrHesseYPD/WJEC-NEA-briefs-2628
+
+The github page can be viewed at:
+https://drhesseypd.github.io/WJEC-NEA-briefs-2628/
+
+Steps to change webpage
+--------------------------
+
+1. Change files and test in the local repo.
+2. Add all of the new and updated files to a commit
+   > git add .
+   
+3. do a local commit
+   > git commit -m "<commit message here>"
+
+4. push the commit to the remote github repo
+   > git push origin main
+   
+ 
